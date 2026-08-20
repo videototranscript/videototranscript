@@ -1,12 +1,14 @@
-# VideoToTranscript
+# Video To Transcript
 
 AI-powered video and audio transcription, subtitles, summaries, and video analysis.
 
-[Visit VideoToTranscript](https://videototranscript.com/)
+[Visit Video To Transcript](https://videototranscript.com/)
+
+[![Video To Transcript AI video transcription interface](./assets/video-to-transcript.png)](https://videototranscript.com/)
 
 ## About
 
-VideoToTranscript is an AI-powered platform that turns videos, audio, and YouTube content into searchable transcripts and subtitles.
+Video To Transcript is an AI-powered platform that turns videos, audio, and YouTube content into searchable transcripts and subtitles.
 
 It helps users:
 
@@ -23,7 +25,7 @@ It helps users:
 
 ## Use Cases
 
-VideoToTranscript is designed for:
+Video To Transcript is designed for:
 
 - Students and lifelong learners
 - Researchers and analysts
@@ -65,6 +67,6 @@ Ask questions about a complete transcript or a selected section of a video and g
 
 ## Get Started
 
-Try VideoToTranscript online:
+Try Video To Transcript online:
 
 https://videototranscript.com/
