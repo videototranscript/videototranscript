@@ -158,6 +158,4 @@ This makes transcripts more useful as an interactive source of information rathe
 
 ## Get Started
 
-Try Video To Transcript online:
-
-https://videototranscript.com/
+Try Video To Transcript online: https://videototranscript.com/
